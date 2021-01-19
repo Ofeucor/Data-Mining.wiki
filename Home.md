@@ -1,12 +1,11 @@
 ¡Bienvenido a la Wiki del reposotorio del proyecto GamePredRater!
 
-En esta wiki te ofrecemos información suplementaria de utilidad para entender las tareas que hemos llevado a cabo a lo largo del proyecto. Puedes consultar las siguientes páginas:
+En esta wiki te ofrecemos información suplementaria de utilidad para entender el contexto del proyecto. Puedes consultar las siguientes páginas:
 
-- Pagina1
-- Pagina2
-- Pagina3
-- Pagina4
-- Pagina5
+- [Pagina1](https://github.com/Ofeucor/Data-Mining/wiki/Papel-de-los-videojuegos-en-la-sociedad-actual)
+- [Pagina2](https://github.com/Ofeucor/Data-Mining/wiki/Proceso-KDD)
+- [Introducción a BigML](https://bigml.com/education/videos)
+- [Introducción a Scikit-Learn](https://scikit-learn.org/stable/auto_examples/index.html)
 
 Si tienes alguna duda sobre cualquier aspecto del proyecto, no dudes en contactar con nosotros por correo electrónico.
 

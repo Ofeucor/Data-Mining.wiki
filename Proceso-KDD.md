@@ -17,3 +17,6 @@ Esta fase contiene un conjunto de tareas dentro de sí misma
 Se evalúan los patrones generados en el paso anterior y su rendimiento para verificar que se cumplen los objetivos
 marcados. Algunos patrones se pueden eliminar por redundancia o irrelevancia, y los que sean útiles se deben presentar
 de forma comprensible para el usuario.
+## Uso del conocimiento descubierto
+Se aplica el conocimiento encontrado al contexto y comenzar a resolver problemas gracias a él. Si los resultados no son
+los deseados, es necesario volver a los pasos anteriores y realizar los cambios necesarios.

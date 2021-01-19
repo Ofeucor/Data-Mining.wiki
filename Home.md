@@ -1,4 +1,4 @@
-¡Bienvenido a la Wiki del reposotorio del proyecto GamePredRater!
+¡Bienvenido a la Wiki del repositorio del proyecto GamePredRater!
 
 En esta wiki te ofrecemos información suplementaria de utilidad para entender el contexto del proyecto. Puedes consultar las siguientes páginas:
 

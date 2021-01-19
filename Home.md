@@ -2,8 +2,8 @@
 
 En esta wiki te ofrecemos información suplementaria de utilidad para entender el contexto del proyecto. Puedes consultar las siguientes páginas:
 
-- [Pagina1](https://github.com/Ofeucor/Data-Mining/wiki/Papel-de-los-videojuegos-en-la-sociedad-actual)
-- [Pagina2](https://github.com/Ofeucor/Data-Mining/wiki/Proceso-KDD)
+- [Papel de los videojuegos en la sociedad actual](https://github.com/Ofeucor/Data-Mining/wiki/Papel-de-los-videojuegos-en-la-sociedad-actual)
+- [Proceso KDD](https://github.com/Ofeucor/Data-Mining/wiki/Proceso-KDD)
 - [Introducción a BigML](https://bigml.com/education/videos)
 - [Introducción a Scikit-Learn](https://scikit-learn.org/stable/auto_examples/index.html)
 
